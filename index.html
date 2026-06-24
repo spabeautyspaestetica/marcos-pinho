@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combo Mechas Marcos Pinho — Regulamento e Condições</title>
+  <meta name="description" content="Combo Mechas Premium com Marcos Pinho — Mechas, esfumado, tonalização, tratamento, finalização e maquiagem. Valor base R$ 1.200,00 (sujeito a acréscimos)." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { font-family: 'Inter', system-ui, sans-serif; }
+    body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .icon { width: 1.25rem; height: 1.25rem; display: inline-block; vertical-align: middle; }
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .chev { transform: rotate(180deg); }
+    .chev { transition: transform .2s ease; }
+    .scroll-smooth { scroll-behavior: smooth; }
+    .gallery-item { position: relative; overflow: hidden; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; display: block; }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-item .placeholder {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #fda4af 0%, #ec4899 100%);
+      color: white; display: flex; align-items: center; justify-content: center;
+      font-size: 1.75rem; font-weight: 200; letter-spacing: .1em;
+    }
+    .avatar-wrap { position: relative; width: 11rem; height: 11rem; }
+    .avatar-wrap img { width: 100%; height: 100%; object-fit: cover; border-radius: 9999px; display: block; box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+    .avatar-wrap .avatar-fallback {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #fecdd3 0%, #f9a8d4 100%);
+      color: white; display: flex; align-items: center; justify-content: center;
+      font-size: 3.75rem; font-weight: 200; border-radius: 9999px;
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+    }
+    .has-image .avatar-fallback,
+    .has-image .placeholder { display: none; }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.smart-img').forEach(function (img) {
+        if (img.complete && img.naturalWidth > 0) {
+          img.parentElement.classList.add('has-image');
+        }
+        img.addEventListener('load', function () {
+          if (img.naturalWidth > 0) img.parentElement.classList.add('has-image');
+        });
+        img.addEventListener('error', function () {
+          img.style.display = 'none';
+        });
+      });
+    });
+  </script>
+</head>
+<body class="bg-white text-slate-900 scroll-smooth">
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-100 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="text-2xl font-light text-slate-900 tracking-tight">Combo Mechas</h1>
+          <p class="text-xs text-slate-500 font-light tracking-widest uppercase mt-1">Marcos Pinho Design de Cor</p>
+        </div>
+        <div class="flex items-center gap-2 text-sm text-slate-600 font-light">
+          <svg class="icon text-slate-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+          <span>Teresina — PI</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+    <!-- HERO / Valor do Combo -->
+    <section class="mb-20">
+      <div class="bg-gradient-to-br from-rose-500 to-pink-600 rounded-3xl p-10 sm:p-16 text-white shadow-2xl">
+        <div class="mb-6 text-5xl">✨</div>
+        <span class="inline-block text-xs tracking-[0.25em] uppercase bg-white/15 text-white px-3 py-1 rounded-full mb-6 font-light">Experiência Premium · Edição Refinada</span>
+        <h2 class="text-4xl sm:text-6xl font-light mb-6 leading-tight tracking-tight">A nova era do<br/>seu cabelo começa aqui.</h2>
+        <p class="text-lg text-white/90 mb-10 font-light leading-relaxed max-w-2xl">
+          Um único atendimento, assinado por Marcos Pinho, reunindo mechas, esfumado, tonalização, tratamento, finalização e maquiagem.
+          Técnica autoral, produtos premium e um resultado pensado para a sua individualidade.
+        </p>
+
+        <div class="mb-10">
+          <p class="text-sm text-white/75 mb-3 font-light">Valor base do Combo</p>
+          <div class="flex items-end gap-3 mb-3">
+            <div class="text-5xl sm:text-6xl font-light">R$ 1.200,00</div>
+          </div>
+
+          <!-- AVISO DESTACADO -->
+          <div class="bg-white/15 backdrop-blur border border-white/30 rounded-2xl p-5 mt-6 max-w-2xl">
+            <p class="text-sm font-medium tracking-wide uppercase text-white mb-2">⚠ ATENÇÃO: O Preço Final Pode Variar</p>
+            <p class="text-sm text-white/95 font-light leading-relaxed">
+              O valor acima é um <strong class="font-medium">valor inicial base para cabelos padrão</strong>.
+              O orçamento definitivo será fornecido apenas <strong class="font-medium">presencialmente</strong>
+              e encontra-se <strong class="font-medium">sujeito a acréscimos adicionais</strong>.
+            </p>
+          </div>
+
+          <p class="text-sm text-white/90 font-light mt-6">
+            Formas de Pagamento: PIX • Cartão de Crédito (até 5x +5%) • Débito à vista • Dinheiro em espécie
+          </p>
+          <p class="text-xs text-white/75 font-light mt-3 italic">
+            Resultado e investimento podem variar conforme a avaliação do cabelo.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#agendamento" class="inline-flex items-center justify-center gap-2 bg-white text-rose-600 hover:bg-rose-50 font-medium py-3 px-8 rounded-xl transition-colors">
+            Agendar avaliação
+            <svg class="icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"/></svg>
+          </a>
+          <a href="#incluso" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-light py-3 px-8 rounded-xl transition-colors border border-white/30">
+            O que está incluído
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE ESTÁ INCLUÍDO -->
+    <section id="incluso" class="mb-20">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-widest uppercase text-rose-600 font-light mb-3">Tudo em um único serviço</p>
+        <h3 class="text-3xl sm:text-4xl font-light text-slate-900 tracking-tight">O que está incluído</h3>
+        <p class="text-slate-600 font-light mt-3 max-w-2xl mx-auto">Seis etapas pensadas para entregar refinamento, brilho e saúde ao seu fio.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl border border-slate-100 p-6 hover:shadow-md transition-shadow">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 text-lg">✦</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Mechas autorais</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Design de cor exclusivo, pensado para o seu tom de pele e estilo.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6 hover:shadow-md transition-shadow">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 text-lg">◐</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Esfumado</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Transição suave entre raiz e comprimento, com efeito natural.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6 hover:shadow-md transition-shadow">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 text-lg">❉</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Tonalização</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Ajuste fino de pigmento para a cor exata que combina com você.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6 hover:shadow-md transition-shadow">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 text-lg">♡</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Tratamento</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Nutrição e proteção do fio com produtos de alta performance.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6 hover:shadow-md transition-shadow">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 text-lg">✺</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Finalização</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Modelagem com técnica e acabamento impecável para o resultado final.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6 hover:shadow-md transition-shadow">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 text-lg">✿</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Maquiagem</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Toque final discreto e elegante para complementar a transformação.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVISO REFORÇADO SOBRE ACRÉSCIMOS -->
+    <section class="mb-20">
+      <div class="border border-amber-200 bg-amber-50 rounded-2xl p-6 sm:p-8">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-xl flex-shrink-0">⚠</div>
+          <div>
+            <h4 class="text-lg font-medium text-amber-900 mb-2">ATENÇÃO: O Preço Final Pode Variar</h4>
+            <p class="text-sm text-amber-900/90 font-light leading-relaxed">
+              O valor de <strong>R$ 1.200,00</strong> é um <strong>valor inicial base para cabelos padrão</strong>.
+              O orçamento definitivo será fornecido apenas <strong>presencialmente</strong>, após avaliação técnica e teste de mecha,
+              e encontra-se <strong>sujeito a acréscimos adicionais</strong> conforme as características do seu cabelo
+              e os serviços extras escolhidos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS ADICIONAIS -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-widest uppercase text-rose-600 font-light mb-3">Personalize seu Combo</p>
+        <h3 class="text-3xl sm:text-4xl font-light text-slate-900 tracking-tight">Serviços Adicionais</h3>
+        <p class="text-slate-600 font-light mt-3 max-w-2xl mx-auto">Itens opcionais que podem somar ao valor base — todos discutidos com você antes do início.</p>
+      </div>
+
+      <div class="space-y-4">
+        <details class="border border-slate-100 rounded-2xl group">
+          <summary class="p-5 flex items-center justify-between hover:bg-slate-50/50 rounded-2xl">
+            <div class="flex items-center gap-2">
+              <span class="text-lg font-light text-slate-900">Tratamentos Premium</span>
+              <span class="text-xs font-light text-rose-600 bg-rose-50 px-2 py-1 rounded">UPGRADE</span>
+            </div>
+            <svg class="chev w-5 h-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </summary>
+          <div class="px-5 pb-5 pt-0 space-y-4">
+            <p class="text-slate-700 font-light text-sm mb-2">Regeneração profunda e nutrição extra com as melhores marcas do mercado.</p>
+            <div class="space-y-3">
+              <div class="flex items-start gap-3 pb-3 border-b border-slate-100"><span class="text-slate-900">✓</span><div><p class="font-light text-slate-900">L'Oreal</p><p class="text-sm text-slate-600 font-light">Valores sob consulta após avaliação técnica</p></div></div>
+              <div class="flex items-start gap-3 pb-3 border-b border-slate-100"><span class="text-slate-900">✓</span><div><p class="font-light text-slate-900">Kerastase</p><p class="text-sm text-slate-600 font-light">Valores sob consulta após avaliação técnica</p></div></div>
+              <div class="flex items-start gap-3 pb-3 border-b border-slate-100"><span class="text-slate-900">✓</span><div><p class="font-light text-slate-900">Senscience</p><p class="text-sm text-slate-600 font-light">Valores sob consulta após avaliação técnica</p></div></div>
+              <div class="flex items-start gap-3"><span class="text-slate-900">✓</span><div><p class="font-light text-slate-900">Wella</p><p class="text-sm text-slate-600 font-light">Valores sob consulta após avaliação técnica</p></div></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="border border-slate-100 rounded-2xl">
+          <summary class="p-5 flex items-center justify-between hover:bg-slate-50/50 rounded-2xl">
+            <div class="flex items-center gap-2">
+              <span class="text-lg font-light text-slate-900">Técnicas e Cortes</span>
+              <span class="text-xs font-light text-rose-600 bg-rose-50 px-2 py-1 rounded">UPGRADE</span>
+            </div>
+            <svg class="chev w-5 h-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </summary>
+          <div class="px-5 pb-5 pt-0 space-y-3">
+            <p class="text-slate-700 font-light text-sm mb-2">Serviços que exigem maior tempo de execução e técnicas de tendência.</p>
+            <div class="flex items-start gap-3 pb-3 border-b border-slate-100"><span class="text-slate-900">✓</span><p class="font-light text-slate-900">Corte Feminino</p></div>
+            <div class="flex items-start gap-3 pb-3 border-b border-slate-100"><span class="text-slate-900">✓</span><p class="font-light text-slate-900">Abertura de Fundo e Free-hands</p></div>
+            <div class="flex items-start gap-3"><span class="text-slate-900">✓</span><p class="font-light text-slate-900">Detalhamentos de Tendências Modernas</p></div>
+          </div>
+        </details>
+
+        <details class="border border-slate-100 rounded-2xl">
+          <summary class="p-5 flex items-center justify-between hover:bg-slate-50/50 rounded-2xl">
+            <div class="flex items-center gap-2">
+              <span class="text-lg font-light text-slate-900">Densidade e Mega Hair</span>
+              <span class="text-xs font-light text-rose-600 bg-rose-50 px-2 py-1 rounded">UPGRADE</span>
+            </div>
+            <svg class="chev w-5 h-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </summary>
+          <div class="px-5 pb-5 pt-0">
+            <p class="text-slate-700 font-light text-sm mb-4">Para cabelos muito cheios ou com Mega Hair.</p>
+            <div class="bg-slate-50 p-4 rounded-lg">
+              <p class="font-light text-slate-900 mb-1">Acréscimo no tamanho/densidade do cabelo</p>
+              <p class="text-2xl font-light text-slate-900">A partir de R$ 100,00</p>
+              <p class="text-sm text-slate-600 font-light mt-2">Devido ao maior consumo de insumos e tempo de dedicação.</p>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SOBRE MARCOS PINHO -->
+    <section class="mb-20">
+      <div class="bg-gradient-to-br from-slate-50 to-rose-50/30 rounded-3xl p-8 sm:p-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+          <div class="md:col-span-1 flex justify-center">
+            <div class="avatar-wrap">
+              <img class="smart-img" src="photos/profile.jpg" alt="Marcos Pinho" />
+              <div class="avatar-fallback">MP</div>
+            </div>
+          </div>
+          <div class="md:col-span-2">
+            <p class="text-xs tracking-widest uppercase text-rose-600 font-light mb-3">Quem assina o seu Combo</p>
+            <h3 class="text-3xl font-light text-slate-900 mb-2 tracking-tight">Marcos Pinho</h3>
+            <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm text-rose-600 hover:text-rose-700 font-light mb-4">
+              <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              @marcospinho_official
+            </a>
+            <p class="text-slate-700 font-light leading-relaxed mb-6">
+              Especialista em transformação capilar, com foco em design de cor e tratamentos premium.
+              Com anos de experiência, meu compromisso é transformar seus cabelos com elegância e sofisticação,
+              utilizando sempre os melhores produtos e técnicas do mercado. Acredito que cada cliente merece atenção
+              personalizada e resultados que reflitam sua individualidade.
+            </p>
+            <div class="flex flex-wrap gap-3 mb-6">
+              <span class="text-sm bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-full font-light">Experiência Comprovada</span>
+              <span class="text-sm bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-full font-light">Transparência Total</span>
+              <span class="text-sm bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-full font-light">Atendimento Personalizado</span>
+            </div>
+            <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gradient-to-r from-fuchsia-600 via-rose-500 to-amber-500 text-white font-medium py-2.5 px-6 rounded-xl hover:opacity-90 transition-opacity">
+              <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Ver portfólio no Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA / PORTFÓLIO -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-widest uppercase text-rose-600 font-light mb-3">Portfólio</p>
+        <h3 class="text-3xl sm:text-4xl font-light text-slate-900 tracking-tight">Transformações reais</h3>
+        <p class="text-slate-600 font-light mt-3 max-w-2xl mx-auto">
+          Uma amostra dos resultados assinados por Marcos Pinho. Acompanhe o trabalho completo no
+          <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="text-rose-600 hover:underline">Instagram</a>.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/01.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 01</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/02.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 02</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/03.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 03</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/04.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 04</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/05.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 05</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/06.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 06</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/07.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 07</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/08.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 08</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/09.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 09</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/10.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 10</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/11.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 11</div></a>
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="gallery-item aspect-square rounded-2xl block"><img class="smart-img" src="photos/12.jpg" alt="Trabalho de Marcos Pinho" loading="lazy" /><div class="placeholder">Foto 12</div></a>
+      </div>
+
+      <div class="text-center mt-8">
+        <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gradient-to-r from-fuchsia-600 via-rose-500 to-amber-500 text-white font-medium py-3 px-8 rounded-xl hover:opacity-90 transition-opacity">
+          <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Ver mais no Instagram
+        </a>
+      </div>
+    </section>
+
+    <!-- PROCESSO DE ATENDIMENTO -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-widest uppercase text-rose-600 font-light mb-3">Como funciona</p>
+        <h3 class="text-3xl sm:text-4xl font-light text-slate-900 tracking-tight">Processo de Atendimento</h3>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl border border-slate-100 p-6">
+          <div class="w-10 h-10 rounded-full bg-rose-600 text-white flex items-center justify-center font-light mb-4">1</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Avaliação técnica</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Análise completa do fio capilar para determinar o melhor procedimento e produtos.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6">
+          <div class="w-10 h-10 rounded-full bg-rose-600 text-white flex items-center justify-center font-light mb-4">2</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Teste de mecha</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Confirmação visual e tátil do resultado antes de qualquer procedimento definitivo.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6">
+          <div class="w-10 h-10 rounded-full bg-rose-600 text-white flex items-center justify-center font-light mb-4">3</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Execução</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Procedimento realizado com técnica profissional e atenção aos detalhes.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6">
+          <div class="w-10 h-10 rounded-full bg-rose-600 text-white flex items-center justify-center font-light mb-4">4</div>
+          <h4 class="font-light text-slate-900 text-lg mb-2">Finalização</h4>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Acabamento impecável com maquiagem complementar e orientações de cuidado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLÍTICAS E CONDIÇÕES -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-widest uppercase text-rose-600 font-light mb-3">Regulamento</p>
+        <h3 class="text-3xl sm:text-4xl font-light text-slate-900 tracking-tight">Políticas e Condições</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl border border-slate-100 p-6">
+          <h4 class="text-xl font-light text-slate-900 mb-3">Sinal de agendamento</h4>
+          <p class="text-xl text-rose-600 font-light mb-2">R$ 100,00 para garantir seu horário</p>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Descontado integralmente no dia do atendimento. Caso o procedimento não seja autorizado após a avaliação, o valor é convertido em taxa de teste + diagnóstico.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6">
+          <h4 class="text-xl font-light text-slate-900 mb-3">Reagendamento</h4>
+          <p class="text-xl text-rose-600 font-light mb-2">Mínimo 48 horas de antecedência</p>
+          <p class="text-sm text-slate-600 font-light leading-relaxed">Fora deste prazo, o sinal não será reembolsado. Solicitamos respeito ao horário reservado especialmente para você.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 p-6 md:col-span-2 bg-amber-50 border-amber-200">
+          <h4 class="text-xl font-light text-amber-900 mb-3">ATENÇÃO: O Preço Final Pode Variar</h4>
+          <p class="text-xl text-amber-900 font-light mb-2">Base: R$ 1.200,00</p>
+          <p class="text-sm text-amber-900/90 font-light leading-relaxed">
+            O valor acima é um <strong>valor inicial base para cabelos padrão</strong>. O orçamento definitivo
+            será fornecido apenas <strong>presencialmente</strong> e encontra-se <strong>sujeito a acréscimos adicionais</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA AGENDAMENTO -->
+    <section id="agendamento" class="mb-12">
+      <div class="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-10 sm:p-14 text-white text-center">
+        <h3 class="text-3xl sm:text-4xl font-light mb-4 tracking-tight">Pronto para uma transformação?</h3>
+        <p class="text-white/80 font-light max-w-2xl mx-auto mb-8">
+          Agende sua avaliação e teste de mecha. Garantimos transparência total — incluindo a composição do valor final — antes de iniciar qualquer procedimento.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://wa.me/5586988220273" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-rose-600 hover:bg-rose-700 text-white font-medium py-3 px-8 rounded-xl transition-colors">
+            Falar no WhatsApp
+            <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/marcospinho_official/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-light py-3 px-8 rounded-xl transition-colors">
+            Instagram @marcospinho_official
+          </a>
+        </div>
+        <p class="text-xs text-white/60 font-light mt-8">
+          R. das Tulípas, 305 — Jóquei, Teresina · PI
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-100 py-8">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-sm text-slate-500 font-light">Especialista em transformação capilar com foco em design de cor e tratamentos premium.</p>
+      <p class="text-xs text-slate-400 font-light mt-3">© 2026 Combo Mechas — Marcos Pinho Design de Cor. Todos os direitos reservados.</p>
+      <p class="text-xs text-slate-400 font-light mt-1 italic">ATENÇÃO: O preço final pode variar. Valor inicial base R$ 1.200,00 — orçamento definitivo apenas presencialmente.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
